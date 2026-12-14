@@ -1,4 +1,4 @@
-# ✦ Magic Christmas — Interactive 3D Gesture Experience
+# Magic Christmas — Interactive 3D Gesture Experience
 
 [中文说明](#中文说明) | [English](#english)
 
